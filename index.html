@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>BKAD Provinsi Kepulauan Riau</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"/>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css"/>
+  <style>
+    :root {
+      --primary-color: #004d40;
+      --secondary-color: #00796b;
+      --accent-color: #ffb300;
+    }
+
+    body {
+      font-family: 'Segoe UI', sans-serif;
+    }
+
+    .navbar {
+      background-color: var(--primary-color);
+    }
+
+    .navbar-brand, .nav-link {
+      color: #fff !important;
+    }
+
+    .nav-link:hover {
+      color: var(--accent-color) !important;
+    }
+
+    .hero {
+      background: linear-gradient(rgba(0, 77, 64, 0.8), rgba(0, 77, 64, 0.8)),
+                  url('https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1350&q=80') center/cover no-repeat;
+      color: white;
+      padding: 100px 20px;
+      text-align: center;
+    }
+
+    .hero h1 {
+      font-size: 3rem;
+      font-weight: bold;
+    }
+
+    .section-title {
+      font-weight: bold;
+      color: var(--primary-color);
+      margin-bottom: 30px;
+    }
+
+    .card {
+      border: none;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    }
+
+    footer {
+      background-color: var(--primary-color);
+      color: white;
+      padding: 40px 0;
+    }
+
+    @media (max-width: 576px) {
+      .hero h1 {
+        font-size: 2rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-dark">
+    <div class="container">
+      <a class="navbar-brand" href="#"><i class="bi bi-building"></i> BKAD Provinsi Kepri</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="#profil">Profil</a></li>
+          <li class="nav-item"><a class="nav-link" href="#program">Program</a></li>
+          <li class="nav-item"><a class="nav-link" href="#laporan">Laporan</a></li>
+          <li class="nav-item"><a class="nav-link" href="#kontak">Kontak</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <h1>Badan Keuangan dan Aset Daerah</h1>
+    <p class="lead">Provinsi Kepulauan Riau</p>
+    <p class="mt-4">Mewujudkan Pengelolaan Keuangan Daerah yang Transparan, Akuntabel, dan Berkelanjutan</p>
+  </section>
+
+  <!-- Profil Section -->
+  <section id="profil" class="py-5">
+    <div class="container">
+      <h2 class="section-title text-center">Profil BKAD</h2>
+      <div class="row">
+        <div class="col-md-6">
+          <p>BKAD Provinsi Kepulauan Riau merupakan unsur pelaksana urusan pemerintahan di bidang keuangan daerah yang berfungsi membantu gubernur dalam menyusun kebijakan teknis, pelaksanaan, dan evaluasi pengelolaan keuangan daerah.</p>
+        </div>
+        <div class="col-md-6">
+          <img src="https://images.unsplash.com/photo-1521791136064-7986c2920216?auto=format&fit=crop&w=800&q=60" class="img-fluid rounded" alt="Kantor BKAD">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Program Section -->
+  <section id="program" class="py-5 bg-light">
+    <div class="container">
+      <h2 class="section-title text-center">Program & Kegiatan</h2>
+      <div class="row g-4">
+        <div class="col-md-4">
+          <div class="card h-100">
+            <div class="card-body">
+              <h5 class="card-title"><i class="bi bi-cash-stack text-success"></i> Pengelolaan APBD</h5>
+              <p class="card-text">Penyusunan, pelaksanaan, dan pertanggungjawaban anggaran pendapatan dan belanja daerah.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card h-100">
+            <div class="card-body">
+              <h5 class="card-title"><i class="bi bi-building text-primary"></i> Manajemen Aset</h5>
+              <p class="card-text">Pendataan, optimalisasi, dan pelestarian aset daerah untuk kesejahteraan masyarakat.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card h-100">
+            <div class="card-body">
+              <h5 class="card-title"><i class="bi bi-graph-up text-warning"></i> Akuntansi dan Pelaporan</h5>
+              <p class="card-text">Penyusunan laporan keuangan berbasis akuntansi pemerintahan yang transparan.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Laporan Section -->
+  <section id="laporan" class="py-5">
+    <div class="container text-center">
+      <h2 class="section-title">Laporan Keuangan</h2>
+      <p class="mb-4">Akses laporan keuangan daerah secara transparan dan akuntabel.</p>
+      <a href="#" class="btn btn-outline-primary me-2"><i class="bi bi-file-earmark-text"></i> Laporan APBD</a>
+      <a href="#" class="btn btn-outline-success"><i class="bi bi-file-earmark-spreadsheet"></i> Laporan Realisasi</a>
+    </div>
+  </section>
+
+  <!-- Kontak Section -->
+  <section id="kontak" class="py-5 bg-light">
+    <div class="container">
+      <h2 class="section-title text-center">Hubungi Kami</h2>
+      <div class="row">
+        <div class="col-md-6">
+          <p><i class="bi bi-geo-alt-fill text-danger"></i> Alamat: Jl. Soekarno-Hatta, Kec. Batu Aji, Kota Batam, Kepulauan Riau</p>
+          <p><i class="bi bi-telephone-fill text-primary"></i> Telepon: (0778) 123456</p>
+          <p><i class="bi bi-envelope-fill text-success"></i> Email: info@bkad.kepriprov.go.id</p>
+        </div>
+        <div class="col-md-6">
+          <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3989.0470851635056!2d103.90922731475398!3d1.1296249956175186!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x31d989c0b5fffff%3A0x3f7c7c7c7c7c7c7c!2sBatu%20Aji%2C%20Kota%20Batam%2C%20Kepulauan%20Riau!5e0!3m2!1sid!2sid!4v1699999999999" width="100%" height="250" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="text-center">
+    <div class="container">
+      <p class="mb-0">&copy; 2025 BKAD Provinsi Kepulauan Riau. All rights reserved.</p>
+      <p class="mt-2">
+        <a href="#" class="text-white me-3"><i class="bi bi-facebook"></i></a>
+        <a href="#" class="text-white me-3"><i class="bi bi-twitter"></i></a>
+        <a href="#" class="text-white"><i class="bi bi-instagram"></i></a>
+      </p>
+    </div>
+  </footer>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
